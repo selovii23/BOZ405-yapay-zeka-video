@@ -1,0 +1,165 @@
+# Yapay Zekâ Destekli Mikro Öğrenme Videolarının Öğrenme Süreçlerine Etkisi
+
+**Ankara Üniversitesi – Bilgisayar ve Öğretim Teknolojileri Eğitimi Bölümü**  
+**Ders:** Proje Geliştirme  
+**Danışman:** Prof. Dr. Mehmet Tekerek  
+**Hazırlayanlar:** Selcan Kaykıl ve Ebru Şipka  
+**2026**
+
+## 1. Giriş ve araştırmanın amacı
+
+Dijital platformlarda kısa video içeriklerinin yaygınlaşması, bu içeriklerin eğitim amacıyla nasıl kullanılabileceği sorusunu gündeme getirmiştir. Mikro öğrenme, belirli bir öğrenme hedefine odaklanan kısa ve küçük bilgi birimleriyle öğrenme yaklaşımıdır. Ancak içeriğin kısa olması tek başına etkili öğrenmeyi garanti etmez; içeriğin doğruluğu, bilgi yoğunluğu, anlatım biçimi ve öğrenenin bilgiyi hatırlama fırsatı da önemlidir.
+
+Bu çalışmada yapay zekâ araçlarıyla hazırlanacak, her biri en fazla bir dakika sürecek mikro öğrenme videolarının izleyici etkileşimi ve öğrenme çıktıları bakımından incelenmesi amaçlanmaktadır. Videoların teması beyin, hafıza, dikkat ve öğrenme olacaktır. Videolar YouTube'da yayımlanacak; izlenme ve izleyici etkileşimi verileri incelenecek, video sonunda kısa anket ve bilgi soruları uygulanacaktır.
+
+Araştırma soruları:
+1. Bir dakikayı geçmeyen videolar izleyicilerin ilgisini ve videoyu tamamlama davranışını nasıl etkilemektedir?
+2. İzleyiciler videoda sunulan bilgileri ne ölçüde anlayıp hatırlamaktadır?
+3. Görsel tasarım, anlatım ve bilgi yoğunluğu izleyicinin öğrenme deneyimiyle nasıl ilişkilidir?
+4. İzleyicilerin yapay zekâ ile hazırlanmış eğitim videolarına yönelik görüşleri nasıldır?
+
+## 2. Literatür taraması ve kaynak değerlendirmeleri
+
+Aşağıdaki çalışmalar mikro öğrenme, yapay zekâ destekli öğretim videoları, çoklu ortam öğrenmesi, bilişsel yük, dikkat ve hatırlama alanlarından seçilmiştir. Her kaynak yayın türü ve içeriği bakımından değerlendirilmiştir.
+
+### 2.1. Mikro öğrenme ve video tabanlı öğrenme
+
+**1. Monib, W. K., Qazi, A. ve Apong, R. A. (2025).** “Microlearning beyond boundaries: A systematic review and a novel framework for improving learning outcomes.” *Heliyon, 11*(2), e41413. Sistematik derleme makalesidir. Mikro öğrenmeye ilişkin 40 çalışmayı inceleyerek yaklaşımın farklı eğitim ortamlarında kullanımını ve öğrenme çıktılarıyla ilişkisini ele alır. Projemiz açısından mikro öğrenmenin yalnızca kısa içerik değil, açık öğrenme hedefi ve uygun tasarım gerektiren bir yaklaşım olduğunu göstermektedir.
+
+**2. Conde-Caballero, D., Castillo-Sarmiento, C. A., Ballesteros-Yáñez, I., Rivero-Jiménez, B. ve Mariano-Juárez, L. (2024).** “Microlearning through TikTok in Higher Education: An Evaluation of Uses and Potentials.” *Education and Information Technologies, 29*, 2365–2385. Araştırma makalesidir. Yükseköğretimde TikTok üzerinden mikro öğrenme uygulamasını ve öğrencilerin bu içeriklere yönelik algılarını inceler. Kısa video platformlarının öğrenme amacıyla kullanılmasını değerlendirmemiz açısından ilişkilidir.
+
+**3. Seidel, N. (2024).** “Short, Long, and Segmented Learning Videos: From YouTube Practice to Enhanced Video Players.” *Technology, Knowledge and Learning, 29*, 1965–1991. Araştırma makalesidir. Kısa, uzun ve bölümlere ayrılmış öğrenme videolarını ele alır. Her konu için tek bir ideal video süresi bulunduğu varsayımının doğru olmayabileceğini gösterir. Bu nedenle bir dakikalık süre projemizde sınanacak bir tasarım kararıdır.
+
+**4. Brame, C. J. (2016).** “Effective Educational Videos: Principles and Guidelines for Maximizing Student Learning from Video Content.” *CBE—Life Sciences Education, 15*(4), es6. Derleme makalesidir. Eğitim videolarında bilişsel yükün yönetilmesi, öğrenci katılımının artırılması ve aktif öğrenmenin desteklenmesi gerektiğini açıklar. Videoların tek bir hedefe odaklanması ve sonunda soru kullanılması kararımızı destekler.
+
+**5. Morgado, M., Botelho, J., Machado, V., Mendes, J. J., Adesope, O. ve Proença, L. (2024).** “Video-based approaches in health education: A systematic review and meta-analysis.” *Scientific Reports, 14*, 23651. Sistematik derleme ve meta-analizdir. Sağlık eğitiminde video temelli yaklaşımların sonuçlarını bir araya getirir. Eğitim videolarının öğrenme çıktılarıyla ilişkisini daha geniş bir bağlamda değerlendirmemize yardımcı olur.
+
+### 2.2. Yapay zekâ destekli öğretim videoları
+
+**6. Netland, T., von Dzengelevski, O., Tesch, K. ve Kwasnitschka, D. (2025).** “Comparing Human-Made and AI-Generated Teaching Videos: An Experimental Study on Learning Effects.” *Computers & Education, 224*, 105164. Deneysel araştırma makalesidir. 447 katılımcıyla yapay zekâ tarafından oluşturulan ve insanlar tarafından hazırlanan öğretim videolarını karşılaştırır. Öğrenme çıktılarında benzer sonuçlar, öğrenme deneyimi değerlendirmelerinde insan yapımı videolar lehine küçük bir fark raporlanmıştır. Yapay zekâ videolarının kullanılabileceğini, ancak içerik ve deneyim kalitesinin ayrıca değerlendirilmesi gerektiğini düşündürür.
+
+### 2.3. Çoklu ortam öğrenmesi ve bilişsel yük
+
+**7. Mayer, R. E. (2017).** “Using Multimedia for E-learning.” *Journal of Computer Assisted Learning, 33*(5), 403–423. Derleme makalesidir. E-öğrenmede görsel ve sözel bilgilerin birlikte sunulmasına ilişkin ilkeleri inceler. Videolarda ses, görsel ve ekrandaki metnin uyumlu kullanılmasına temel oluşturur.
+
+**8. Mayer, R. E. ve Moreno, R. (2003).** “Nine Ways to Reduce Cognitive Load in Multimedia Learning.” *Educational Psychologist, 38*(1), 43–52. Kuramsal/derleme makalesidir. Çoklu ortam öğrenmesinde bilişsel yükü azaltmaya yönelik tasarım ilkelerini açıklar. Kısa videolarda aynı anda fazla metin, görsel ve ses bilgisi sunmaktan kaçınmamız gerektiğini destekler.
+
+**9. Mutlu-Bayraktar, D., Cosgun, V. ve Altan, T. (2019).** “Cognitive Load in Multimedia Learning Environments: A Systematic Review.” *Computers & Education, 141*, 103618. Sistematik derleme makalesidir. Çoklu ortam öğrenme ortamlarında bilişsel yük araştırmalarını inceler. Öğretim materyalinin tasarımının öğrenenin zihinsel çabasını etkileyebildiğini ortaya koyar.
+
+**10. Tseng, S.-S. (2021).** “The Influence of Teacher Annotations on Student Learning Engagement and Video Watching Behaviors.” *International Journal of Educational Technology in Higher Education, 18*, Article 7. Araştırma makalesidir. Öğretim videolarındaki açıklama ve görsel işaretlerin izleme davranışı ve öğrenmeye katılımla ilişkisini inceler. Videolarda anahtar kavramların kısa metinlerle vurgulanması fikrini destekler.
+
+### 2.4. Hafıza, hatırlama ve dikkat
+
+**11. Roediger, H. L. ve Butler, A. C. (2011).** “The Critical Role of Retrieval Practice in Long-Term Retention.” *Trends in Cognitive Sciences, 15*(1), 20–27. Derleme makalesidir. Bilgiyi bellekten geri çağırma uygulamalarının uzun süreli hatırlamadaki rolünü ele alır. Video sonundaki bilgi sorularının yalnızca ölçme değil, öğrenmeyi destekleme işlevi de olabileceğini düşündürür.
+
+**12. Karpicke, J. D. ve Roediger, H. L. (2008).** “The Critical Importance of Retrieval for Learning.” *Science, 319*(5865), 966–968. Deneysel araştırma makalesidir. Tekrar çalışma ve bilgiyi hatırlama uygulamalarını karşılaştırır; hatırlama pratiğinin öğrenme açısından önemini gösterir. Video sonrası kısa bilgi testi tasarımımızla ilişkilidir.
+
+**13. Carpenter, S. K., Pan, S. C. ve Butler, A. C. (2022).** “The Science of Effective Learning with Spacing and Retrieval Practice.” *Nature Reviews Psychology, 1*, 496–511. Derleme makalesidir. Aralıklı çalışma ve hatırlama uygulamalarına ilişkin araştırmaları değerlendirir. Öğrenilen bilgilerin farklı zamanlarda tekrar edilmesinin önemini açıklar.
+
+**14. Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T. ve Rohrer, D. (2006).** “Distributed Practice in Verbal Recall Tasks: A Review and Quantitative Synthesis.” *Psychological Bulletin, 132*(3), 354–380. Meta-analizdir. Aralıklı çalışmanın hatırlama üzerindeki etkisini çok sayıda deney üzerinden inceler. Tek seferlik video izlemenin ötesinde tekrarın önemini vurgular.
+
+**15. Chen, Q., Yan, Z., Moeyaert, M. ve Bangert-Drowns, R. (2025).** “Mobile Multitasking in Learning: A Meta-analysis of Effects of Mobilephone Distraction on Young Adults’ Immediate Recall.” *Computers in Human Behavior, 162*, 108432. Meta-analizdir. Mobil telefon kaynaklı dikkat bölünmelerinin genç yetişkinlerin anlık hatırlamasıyla ilişkisini inceleyen deneysel çalışmaları bir araya getirir. Dikkat ve odaklanma konularının eğitim içeriklerinde ele alınmasını destekler.
+
+## 3. Kaynakların ortak bulguları ve farklılıkları
+
+İncelenen çalışmaların ortak noktası, eğitim videosunun etkisinin yalnızca kısa veya uzun olmasına bağlı olmamasıdır. Mikro öğrenme araştırmaları kısa ve belirli bir hedefe odaklanan içeriklerin farklı eğitim ortamlarında kullanılabildiğini göstermektedir. Çoklu ortam öğrenmesi araştırmaları ise görsel ve işitsel unsurların uyumlu sunulması, gereksiz ayrıntıların azaltılması ve bilişsel yükün yönetilmesi üzerinde durmaktadır.
+
+Hafıza araştırmaları, bilgiyi yalnızca izlemek yerine hatırlamaya çalışmanın ve tekrarların zamana yayılmasının öğrenme açısından önemini göstermektedir. Bu nedenle video sonlarında kısa bilgi soruları kullanılması planlanmaktadır. Dikkat araştırmaları da dijital ortamlardaki bölünmelerin hatırlamayı olumsuz etkileyebileceğine işaret etmektedir.
+
+Çalışmalar yöntem ve odak bakımından farklılaşmaktadır. Bazıları deneysel yöntemle öğrenme çıktısını ölçerken, bazıları sistematik derleme veya meta-analiz yoluyla önceki araştırmaları birleştirmektedir. Bazı çalışmalar video tasarımına, bazıları hafıza, dikkat veya teknoloji kabulüne odaklanmaktadır. Bu nedenle bulgular aynı ölçütle doğrudan karşılaştırılmamalıdır.
+
+Yapay zekâ videolarını doğrudan inceleyen Netland ve arkadaşlarının (2025) çalışması, öğrenme çıktılarında benzer sonuçlar bildirse de bu durum her yapay zekâ videosunun etkili olacağını kanıtlamaz. İçeriğin doğruluğu, anlatımı ve görsel tasarımı önemini korumaktadır.
+
+Bu bulgular doğrultusunda projemizde izlenme sayısı tek başına öğrenme başarısı kabul edilmeyecektir. YouTube verileri izleyici etkileşimini, video sonundaki bilgi soruları ise öğrenilen içeriğin hatırlanmasına ilişkin bir göstergeyi değerlendirmek için kullanılacaktır.
+
+## 4. Etik değerlendirme
+
+### 4.1. Rıza ve gönüllü katılım
+
+Katılımcılara araştırmanın amacı, kapsamı, tahmini süresi ve toplanacak verilerin kullanım biçimi açıklanacaktır. Katılım gönüllülük esasına dayanacak; katılımcılar istedikleri zaman araştırmadan ayrılabilecektir. Veri toplamadan önce danışman ve ilgili kurumun etik kurul/izin gereklilikleri kontrol edilecektir.
+
+### 4.2. Gizlilik ve kişisel verilerin korunması
+
+Araştırma amacı için gerekli olmayan ad, telefon ve e-posta gibi kişisel bilgiler toplanmayacaktır. Veriler mümkün olduğunca anonim biçimde değerlendirilecek, ham verilere yalnızca araştırma ekibi erişecektir. Sonuçlar paylaşılırken katılımcı kimliğini ortaya çıkarabilecek bilgilere yer verilmeyecektir. YouTube verileri de toplulaştırılmış izlenme ve etkileşim göstergeleriyle sınırlandırılacaktır.
+
+### 4.3. Çıkar çatışması ve tarafsızlık
+
+Araştırma ekibi, yapay zekâ ile hazırlanan videoların başarılı olduğunu gösterme beklentisiyle yalnızca olumlu sonuçları seçmemelidir. Olumlu ve olumsuz bulgular birlikte raporlanmalıdır. Kullanılan yapay zekâ araçları ve varsa ücretli hizmetler açıkça belirtilmelidir.
+
+### 4.4. Yapay zekâ doğruluğu ve telif
+
+Yapay zekâ tarafından oluşturulan bilimsel bilgiler güvenilir akademik kaynaklardan kontrol edilecektir. Videolarda yapay zekâ kullanımına ilişkin şeffaf olunacaktır. Kullanılacak görsel, müzik ve seslerin lisans koşulları incelenecek; başka çalışmalardan alınan bilgi ve fikirler kaynaklandırılacaktır.
+
+## 5. Literatür tarama yöntemi
+
+Literatür taraması, yapay zekâ destekli mikro öğrenme videoları, eğitim videolarının öğrenme üzerindeki etkileri, bilişsel yük, dikkat ve hafıza konularını kapsayacak şekilde yürütülmüştür. Kaynaklara ulaşmak için Google Akademik, PubMed ve akademik dergilerin yayıncı sayfalarından yararlanılmıştır. Aramalarda “microlearning”, “AI-generated teaching videos”, “educational videos”, “video-based learning”, “cognitive load”, “attention”, “memory” ve “retrieval practice” anahtar kelimeleri kullanılmıştır. Bulunan çalışmaların başlık, yazar, yayın yılı, yayın türü, dergi bilgisi ve DOI kayıtları incelenmiştir. Proje konusuyla ilişkili hakemli akademik makaleler seçilmiş; deneysel araştırmalar, derleme çalışmaları ve meta-analizler türleri dikkate alınarak değerlendirilmiştir. Kaynakların bulguları doğrudan kopyalanmadan, anlamları korunarak özgün ifadelerle özetlenmiş ve metin içinde atıf yapılmıştır.
+
+## 6. Sonuç
+
+İncelenen çalışmalar, mikro öğrenme videolarının eğitim amacıyla kullanılabileceğini; ancak etkili öğrenmenin yalnızca kısa içerik sunulmasına bağlı olmadığını göstermektedir. İçeriğin öğrenme hedefine uygun olması, bilimsel açıdan doğru bilgiler içermesi, görsel ve işitsel unsurların dengeli kullanılması ve öğrenenin bilgiyi hatırlamasına fırsat verilmesi önemlidir.
+
+Yapay zekâ araçları kısa eğitim videolarının hazırlanmasını kolaylaştırabilir. Bununla birlikte yapay zekâ tarafından üretilen içeriklerin doğruluğunun kontrol edilmesi ve öğrenme çıktılarının ayrıca değerlendirilmesi gerekir. Bu nedenle projemizde YouTube izlenme verileri, izleyici görüşleri ve video sonundaki bilgi soruları birlikte ele alınacaktır.
+
+## Kaynakça (APA 7)
+
+Brame, C. J. (2016). Effective educational videos: Principles and guidelines for maximizing student learning from video content. *CBE—Life Sciences Education, 15*(4), es6. https://doi.org/10.1187/cbe.16-03-0125
+
+Carpenter, S. K., Pan, S. C., & Butler, A. C. (2022). The science of effective learning with spacing and retrieval practice. *Nature Reviews Psychology, 1*, 496–511. https://doi.org/10.1038/s44159-022-00089-1
+
+Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., & Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. *Psychological Bulletin, 132*(3), 354–380. https://doi.org/10.1037/0033-2909.132.3.354
+
+Chen, Q., Yan, Z., Moeyaert, M., & Bangert-Drowns, R. (2025). Mobile multitasking in learning: A meta-analysis of effects of mobilephone distraction on young adults’ immediate recall. *Computers in Human Behavior, 162*, 108432. https://doi.org/10.1016/j.chb.2024.108432
+
+Conde-Caballero, D., Castillo-Sarmiento, C. A., Ballesteros-Yáñez, I., Rivero-Jiménez, B., & Mariano-Juárez, L. (2024). Microlearning through TikTok in higher education: An evaluation of uses and potentials. *Education and Information Technologies, 29*, 2365–2385. https://doi.org/10.1007/s10639-023-11904-4
+
+Karpicke, J. D., & Roediger, H. L. (2008). The critical importance of retrieval for learning. *Science, 319*(5865), 966–968. https://doi.org/10.1126/science.1152408
+
+Mayer, R. E. (2017). Using multimedia for e-learning. *Journal of Computer Assisted Learning, 33*(5), 403–423. https://doi.org/10.1111/jcal.12197
+
+Mayer, R. E., & Moreno, R. (2003). Nine ways to reduce cognitive load in multimedia learning. *Educational Psychologist, 38*(1), 43–52. https://doi.org/10.1207/S15326985EP3801_6
+
+Monib, W. K., Qazi, A., & Apong, R. A. (2025). Microlearning beyond boundaries: A systematic review and a novel framework for improving learning outcomes. *Heliyon, 11*(2), e41413. https://doi.org/10.1016/j.heliyon.2024.e41413
+
+Morgado, M., Botelho, J., Machado, V., Mendes, J. J., Adesope, O., & Proença, L. (2024). Video-based approaches in health education: A systematic review and meta-analysis. *Scientific Reports, 14*, 23651. https://doi.org/10.1038/s41598-024-73671-7
+
+Mutlu-Bayraktar, D., Cosgun, V., & Altan, T. (2019). Cognitive load in multimedia learning environments: A systematic review. *Computers & Education, 141*, 103618. https://doi.org/10.1016/j.compedu.2019.103618
+
+Netland, T., von Dzengelevski, O., Tesch, K., & Kwasnitschka, D. (2025). Comparing human-made and AI-generated teaching videos: An experimental study on learning effects. *Computers & Education, 224*, 105164. https://doi.org/10.1016/j.compedu.2024.105164
+
+Roediger, H. L., & Butler, A. C. (2011). The critical role of retrieval practice in long-term retention. *Trends in Cognitive Sciences, 15*(1), 20–27. https://doi.org/10.1016/j.tics.2010.09.003
+
+Seidel, N. (2024). Short, long, and segmented learning videos: From YouTube practice to enhanced video players. *Technology, Knowledge and Learning, 29*, 1965–1991. https://doi.org/10.1007/s10758-024-09745-2
+
+Tseng, S.-S. (2021). The influence of teacher annotations on student learning engagement and video watching behaviors. *International Journal of Educational Technology in Higher Education, 18*, Article 7. https://doi.org/10.1186/s41239-021-00242-5
+
+## Kaynakça (IEEE)
+
+[1] C. J. Brame, “Effective educational videos: Principles and guidelines for maximizing student learning from video content,” *CBE—Life Sciences Education*, vol. 15, no. 4, Art. no. es6, 2016, doi: 10.1187/cbe.16-03-0125.
+
+[2] S. K. Carpenter, S. C. Pan, and A. C. Butler, “The science of effective learning with spacing and retrieval practice,” *Nature Reviews Psychology*, vol. 1, pp. 496–511, 2022, doi: 10.1038/s44159-022-00089-1.
+
+[3] N. J. Cepeda, H. Pashler, E. Vul, J. T. Wixted, and D. Rohrer, “Distributed practice in verbal recall tasks: A review and quantitative synthesis,” *Psychological Bulletin*, vol. 132, no. 3, pp. 354–380, 2006, doi: 10.1037/0033-2909.132.3.354.
+
+[4] Q. Chen, Z. Yan, M. Moeyaert, and R. Bangert-Drowns, “Mobile multitasking in learning: A meta-analysis of effects of mobilephone distraction on young adults’ immediate recall,” *Computers in Human Behavior*, vol. 162, Art. no. 108432, 2025, doi: 10.1016/j.chb.2024.108432.
+
+[5] D. Conde-Caballero, C. A. Castillo-Sarmiento, I. Ballesteros-Yáñez, B. Rivero-Jiménez, and L. Mariano-Juárez, “Microlearning through TikTok in higher education: An evaluation of uses and potentials,” *Education and Information Technologies*, vol. 29, pp. 2365–2385, 2024, doi: 10.1007/s10639-023-11904-4.
+
+[6] J. D. Karpicke and H. L. Roediger, “The critical importance of retrieval for learning,” *Science*, vol. 319, no. 5865, pp. 966–968, 2008, doi: 10.1126/science.1152408.
+
+[7] R. E. Mayer, “Using multimedia for e-learning,” *Journal of Computer Assisted Learning*, vol. 33, no. 5, pp. 403–423, 2017, doi: 10.1111/jcal.12197.
+
+[8] R. E. Mayer and R. Moreno, “Nine ways to reduce cognitive load in multimedia learning,” *Educational Psychologist*, vol. 38, no. 1, pp. 43–52, 2003, doi: 10.1207/S15326985EP3801_6.
+
+[9] W. K. Monib, A. Qazi, and R. A. Apong, “Microlearning beyond boundaries: A systematic review and a novel framework for improving learning outcomes,” *Heliyon*, vol. 11, no. 2, Art. no. e41413, 2025, doi: 10.1016/j.heliyon.2024.e41413.
+
+[10] M. Morgado, J. Botelho, V. Machado, J. J. Mendes, O. Adesope, and L. Proença, “Video-based approaches in health education: A systematic review and meta-analysis,” *Scientific Reports*, vol. 14, Art. no. 23651, 2024, doi: 10.1038/s41598-024-73671-7.
+
+[11] D. Mutlu-Bayraktar, V. Cosgun, and T. Altan, “Cognitive load in multimedia learning environments: A systematic review,” *Computers & Education*, vol. 141, Art. no. 103618, 2019, doi: 10.1016/j.compedu.2019.103618.
+
+[12] T. Netland, O. von Dzengelevski, K. Tesch, and D. Kwasnitschka, “Comparing human-made and AI-generated teaching videos: An experimental study on learning effects,” *Computers & Education*, vol. 224, Art. no. 105164, 2025, doi: 10.1016/j.compedu.2024.105164.
+
+[13] H. L. Roediger and A. C. Butler, “The critical role of retrieval practice in long-term retention,” *Trends in Cognitive Sciences*, vol. 15, no. 1, pp. 20–27, 2011, doi: 10.1016/j.tics.2010.09.003.
+
+[14] N. Seidel, “Short, long, and segmented learning videos: From YouTube practice to enhanced video players,” *Technology, Knowledge and Learning*, vol. 29, pp. 1965–1991, 2024, doi: 10.1007/s10758-024-09745-2.
+
+[15] S.-S. Tseng, “The influence of teacher annotations on student learning engagement and video watching behaviors,” *International Journal of Educational Technology in Higher Education*, vol. 18, Art. no. 7, 2021, doi: 10.1186/s41239-021-00242-5.
